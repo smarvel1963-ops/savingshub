@@ -1,0 +1,63 @@
+<!doctype html>
+<!-- SAVE AS: privacy.html · LOCATION: C:/MarvelApps/savingshub/privacy.html
+     Savings Hub privacy policy (2026-12-21). Same structure as the other Hubs'. Plain words; only claims the code actually backs
+     (shared Hub engine in the Day Hub repo, DH_MODE "savings" + savings.js). Update the date whenever a data flow changes. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Savings Hub Privacy</title>
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <style>
+    :root { --bg: #fff8f2; --fg: #392a35; --dim: #6d5f69; --accent: #a8410f; --line: rgba(0,0,0,.12); }
+    @media (prefers-color-scheme: dark) { :root { --bg: #2a1826; --fg: #fffdfb; --dim: #d9c7cf; --accent: #ffb489; --line: rgba(255,255,255,.14); } }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 28px 16px 60px; }
+    h1 { font-size: 28px; margin: 0 0 4px; } h2 { font-size: 19px; margin: 28px 0 6px; }
+    .dim { color: var(--dim); font-size: 17px; } a { color: var(--accent); }
+    .wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 18px; } td, th { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+    th { font-size: 17px; color: var(--dim); font-weight: 600; }
+  </style>
+</head>
+<body><main>
+  <h1>Savings Hub privacy policy</h1>
+  <p class="dim">Savings Hub is an app by Marvel Corp, part of the Hub family of apps. Last updated December 21, 2026.</p>
+
+  <h2>The short version</h2>
+  <p>What you put in Savings Hub stays on your phone. There are no Savings Hub accounts, no ad trackers and no analytics in the app. The website version, opened in a web browser, adds one to an anonymous visit count when a page opens - only which page and where the visitor came from, with no cookies, no account and nothing you type. The installed app never does this. Your information is never sold and never used for advertising. One optional AI feature sends some of it to an AI service to answer you - only when you use it - and it is listed below.</p>
+
+  <h2>What stays on your phone</h2>
+  <p>Everything you type: the offers and prices you note, your shopping lists, coupons, price targets, bills, subscriptions with your own notes on how to cancel them, savings goals and what you put toward them, discounts you want to remember, rewards you are waiting for and the savings you record. These are saved in your browser's storage on this phone (or in the app's storage when installed).</p>
+  <p>Photos you add (a price tag, a coupon, a receipt) are kept in a separate store on your phone. They are never put in the backup and are never sent anywhere by the app. They leave the phone only when you save a copy or share one yourself.</p>
+  <p><b>We never ask for</b> your bank login, a bank number, a card number or your Social Security number. Savings Hub never connects to a bank or a store account.</p>
+  <p><b>Deleting:</b> Settings → <b>Erase everything</b> deletes your Savings Hub information on the phone, photos included. It offers you a copy first.</p>
+
+  <h2>Not a store, a bank or a coupon site</h2>
+  <p>Savings Hub does not sell anything, does not read store prices and does not collect coupons or cashback for you. Every price, offer and coupon in it is one you entered, so check the store's own price before you buy. "Recorded savings" counts only the savings you record yourself. The app never cancels a subscription or pays a bill: it keeps your own notes and reminds you.</p>
+
+  <h2>What leaves your phone, and why</h2>
+  <div class="wrap"><table>
+    <tr><th>When</th><th>What is sent</th><th>To whom</th></tr>
+    <tr><td>Always (opening the app)</td><td>Normal web requests (your IP address, browser type)</td><td>GitHub Pages, which hosts the app, and Google Fonts, which supplies the lettering.</td></tr>
+    <tr><td>The download count (website version, from version 2.26)</td><td>When you install the app from its website, one is added to its download count. The app's name is all we get, nothing about you or your phone. The website version also looks up that count about once a day, to show it beside the version number.</td><td>Our relay (a Google Apps Script run by Marvel Corp). The Google Play app sends nothing for this.</td></tr>
+    <tr><td>If you touch a microphone and talk</td><td>The sound of what you say</td><td>Your phone's own speech service (Google's on Android, Apple's on an iPhone), which turns it into words. The sound never comes to us.</td></tr>
+    <tr><td>If you use 💡 Ask with the AI helper on</td><td>Your question, and only the one thing you chose to ask about (for example one offer, one coupon or one bill, with its price and dates). Nothing else you typed and no photos are sent.</td><td>Our relay (a Google Apps Script run by Marvel Corp), which passes them to Anthropic's Claude to get the answer. Our relay does not save them. Anthropic deletes them within 30 days, unless the law requires otherwise.</td></tr>
+    <tr><td>If you open a link</td><td>A link you saved yourself (a store's page, a cancel page) goes to that website.</td><td>The website you open.</td></tr>
+    <tr><td>If you connect Google Calendar</td><td>Savings Hub adds your bill due dates, subscription renewals and coupon end dates (the name and the amount), to a calendar called <b>My Hubs</b> in your Google account and keeps them up to date there. It makes that calendar the first time, and every Hub app shares it. To find it again, the app looks at the list of your calendars. That permission doesn't let it open or change your other calendars. If you also tap <b>Also show my Google events here</b> and say yes to Google, the app reads the events on your main Google calendar, from yesterday to about two weeks ahead, and shows them on your days. It changes nothing there. Connected before version 2.08? Savings Hub keeps using your main calendar until you move to My Hubs. Then it copies its own items over and takes its own old ones off.</td><td>Google, directly from your phone. The sign-in token is kept on your phone and expires after about an hour. The My Hubs calendar stays in your Google account until you delete it there, also after you disconnect or erase the app.</td></tr>
+    <tr><td>If you turn on backup</td><td>A copy of your Savings Hub information (not photos)</td><td>A hidden app folder in <b>your own</b> Google Drive. Only the Hub apps on your devices can read it. We cannot.</td></tr>
+    <tr><td>If you have Hub AI Credits or unlock a purchase</td><td>The email you bought with and your phone's random id</td><td>Our relay, which checks the purchase with Whop, the store that sold it, and keeps only scrambled (one-way) ids - never your email. We never see card details.</td></tr>
+    <tr><td>If you turn on reminders</td><td>Nothing. Reminders come from your phone itself.</td><td>No one</td></tr>
+  </table></div>
+  <p><b>The AI helper's counts.</b> Our relay counts how many questions come in each day. It also keeps how many answers each kind of task gave and what they cost us, by day, with a total for the month; that part never holds who asked. If you pay for the AI helper, the number of questions you used is kept under a scrambled (one-way) id, never your email. No count holds your words. Your phone keeps a list of the last 50 times the AI helper answered in this Hub (what kind, when and how many credits, never your words or its answer) and how many each month. They are part of your own backup if you turn Backup on, and Erase everything removes them from the phone.</p>
+
+  <h2>Google data</h2>
+  <p>Savings Hub's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Google data is used only to provide the features you turned on, in the app, on your phone, with one exception that you choose yourself: the AI helper. Only if you tick <b>Let the AI helper see my Google events</b> (off unless you turn it on) and use Ask, the titles, times and places of your Google Calendar events from yesterday to two weeks ahead are sent through our relay to Anthropic's Claude to get that answer. Our relay does not save them. Anthropic deletes them within 30 days, unless its safety rules or the law make it keep them longer. Without that tick, or with the AI helper off, none of this is sent. Google data is not sold, not used for advertising, and no person at Marvel Corp reads it. Savings Hub does not use Google user data, including data from Google Workspace APIs, to develop, improve or train AI or machine learning models. Anthropic's business terms don't let it train its models on what we send for an answer either. Your Google Calendar events come straight from Google to your phone over an encrypted connection and are kept only in the app on that phone: never on a server of ours, and never in your backup. They leave the app when you stop showing them there, disconnect Google Calendar or erase the app. To disconnect, use ⚙ Settings in Savings Hub or remove the app at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>. The backup copy can be deleted from Google Drive → Settings → Manage apps.</p>
+
+  <h2>Children</h2>
+  <p>Savings Hub is made for adults. It has no accounts and does not knowingly collect information from children under 13.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href="mailto:smarvel1963@gmail.com">smarvel1963@gmail.com</a>.</p>
+</main></body>
+</html>

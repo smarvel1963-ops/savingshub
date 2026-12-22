@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- SAVE AS: index.html  ·  LOCATION: C:/MarvelApps/savingshub/index.html
+     SAVINGS HUB - a Hub family app, its own app at smarvel1963-ops.github.io/savingshub/ (Scott's design package 12/21/2026:
+     C:/MarvelApps/docs/new_apps/from_scott_2026-12-21/savings_hub/). Its own page, icons, install and offline worker; it runs the shared Hub engine in the
+     Day Hub repo with DH_MODE = "savings" (+ savings.js, savingspages.js, savingstiles.css). Its own data (savingshub.v1) and photos (savingshub.photos),
+     kept on this phone. Every price, coupon and saving in it is one the person typed or photographed: no store feeds, no bank. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff8f2" id="themeColor">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Savings Hub</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../dayhub/styles.css">
+  <link rel="stylesheet" href="../dayhub/savingstiles.css">
+</head>
+<body class="svapp">
+  <header id="hero" class="hero"></header>
+
+  <main id="cards" class="cards"></main>
+
+  <button id="fab" class="fab" aria-label="Add something">+</button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- quick add -->
+  <div id="qa" class="sheet hidden" role="dialog" aria-modal="true" aria-label="Add">
+    <div class="sheet-body">
+      <div class="grab"></div>
+      <div class="sheet-head"><h2>Add</h2><button class="icon-btn" data-close="qa" aria-label="Close">✕</button></div>
+      <div id="qaTypes" class="seg"></div>
+      <form id="qaForm" class="qa-form"></form>
+    </div>
+  </div>
+
+  <!-- settings -->
+  <div id="sheet" class="sheet hidden" role="dialog" aria-modal="true" aria-label="Settings">
+    <div class="sheet-body">
+      <div class="grab"></div>
+      <div class="sheet-head"><h2>Make it yours</h2><button class="icon-btn" data-close="sheet" aria-label="Close">✕</button></div>
+      <label class="field">Your first name <input id="setName" placeholder="e.g. Sam"></label>
+      <label class="field">Weather: city or ZIP code <input id="setCity" placeholder="e.g. Denver, CO  or  80202" inputmode="text"></label>
+      <label class="field">Profession
+        <select id="setPack"></select>
+      </label>
+      <h3>Cards — ▲▼ to move, switch to show or hide</h3>
+      <ul id="cardList" class="card-list"></ul>
+      <p class="fine"><b>Savings Hub — a Marvel Corp app.</b> Its own app, and part of the Hub family with Day Hub, Money Hub and the other Hubs. Everything you type stays on this phone unless you turn on backup; your photos stay on this phone only. Savings Hub is not a store, a bank or a coupon site: every price, coupon and saving in it is one you typed or photographed yourself.</p>
+    </div>
+  </div>
+
+  <script>window.DH_MODE = "savings";</script>
+  <script src="../dayhub/features.js"></script>
+  <script src="../dayhub/app.js"></script>
+  <script src="../dayhub/scenes.js"></script>
+  <script src="../dayhub/cruise.js"></script>
+  <script src="../dayhub/shell.js"></script>
+  <script src="../dayhub/trip.js"></script>
+  <script src="../dayhub/ships.js"></script>
+  <script src="../dayhub/savings.js"></script>
+  <script src="../dayhub/savingspages.js"></script>
+  <script src="../dayhub/basics.js"></script>
+  <script src="../dayhub/ui.js"></script>
+</body>
+</html>
